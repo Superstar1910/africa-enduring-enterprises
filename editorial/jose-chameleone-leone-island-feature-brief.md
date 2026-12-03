@@ -22,6 +22,12 @@ The story follows the practices Chameleone developed and asks which ones other p
 | “Baliwa,” official video published February 2020 | Compare direct online publication with the early work of delivering records to radio. |
 | “Anaweza” with Fik Fameica, listed in 2025 | Revisit collaboration once the artist brings an established catalogue and audience to the relationship. |
 
+## Audience geography from YouTube comments
+
+An informal, user-supplied scan of YouTube comments identified country references to **Uganda, Kenya, Tanzania, Rwanda, the Democratic Republic of the Congo (DRC), South Sudan, Malawi, Zambia, Guatemala, Cameroon, Ghana, Burundi, Mozambique, and Botswana**. These 14 country mentions suggest where to investigate how the music travelled, from the East African radio and club circuit to later digital discovery.
+
+The underlying comments have yet to be reviewed for this feature. Country references may indicate a commenter’s location, origin, diaspora affiliation, or simply a place mentioned in the discussion. Use the list as a reporting lead. Strengthen it with a dated sample of video and comment links, then compare the countries with channel-level geography data if available, as well as documented airplay, collaborations, and tour or booking records. Report each type of evidence on its own terms.
+
 ## Reporting questions
 
 - **People.** Ask former artists, producers and managers which routines they learned at Leone Island, which they carried elsewhere, and which they developed independently.
